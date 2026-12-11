@@ -1,0 +1,6 @@
+{
+  "name": "Kitzch Pöp — Fairly Odd Christmas Portal",
+  "description": "Retro 2000s cartoon portal for Kitzch Pöp featuring a Fairly OddParents Christmas theme, 12-member squad showcase, customizable Cosmo & Wanda Flappy Fairy arcade game, and high-score leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

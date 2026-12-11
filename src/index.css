@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fredoka', cursive, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'Space Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: #1e1b2e;
+    background-color: #f9b4d0;
+    background-image:
+      linear-gradient(45deg, rgba(255, 255, 255, 0.24) 25%, transparent 25%),
+      linear-gradient(-45deg, rgba(255, 255, 255, 0.24) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.24) 75%),
+      linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.24) 75%);
+    background-size: 64px 64px;
+    background-position: 0 0, 0 32px, 32px -32px, -32px 0;
+    background-attachment: fixed;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+.font-cartoon {
+  font-family: var(--font-display);
+}
+
+.font-score {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Classic 2000s Cartoon Network striped blue main stage */
+.portal-blue-stage {
+  background-color: #38bdf8;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #38bdf8 0px,
+    #38bdf8 10px,
+    #22a7ec 10px,
+    #22a7ec 20px
+  );
+}
+
+/* Glossy 2000s candy nav & button bevel */
+.glossy-pink-bar {
+  background: linear-gradient(180deg, #ff99c8 0%, #f45b9a 48%, #dc2f78 52%, #ec4899 100%);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.65), 0 4px 0 #831843;
+}
+
+.glossy-red-btn {
+  background: linear-gradient(180deg, #ff7eb3 0%, #f43f5e 48%, #be123c 52%, #e11d48 100%);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.65), 0 3px 0 #4c0519;
+}
+
+.glossy-red-btn:hover {
+  filter: brightness(1.07);
+}
+
+.glossy-red-btn:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.4), 0 1px 0 #4c0519;
+}
+
+.glossy-green-btn {
+  background: linear-gradient(180deg, #bef264 0%, #65a30d 48%, #3f6212 52%, #4d7c0f 100%);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.65), 0 3px 0 #1a2e05;
+}
+
+.glossy-green-btn:hover {
+  filter: brightness(1.07);
+}
+
+.glossy-green-btn:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.4), 0 1px 0 #1a2e05;
+}
+
+.cartoon-panel-border {
+  border: 3px solid #1e1b2e;
+  box-shadow: 0 5px 0 #1e1b2e;
+}
+
+.cartoon-card-pink {
+  border: 3px solid #be185d;
+  box-shadow: 0 5px 0 #831843;
+}
+
+/* Snowfall animation */
+@keyframes snowfall {
+  0% {
+    transform: translateY(-10vh) translateX(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(105vh) translateX(24px);
+    opacity: 0;
+  }
+}
+
+.snowflake-particle {
+  animation: snowfall linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake-particle {
+    animation: none;
+    display: none;
+  }
+}
